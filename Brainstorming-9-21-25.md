@@ -1,4 +1,4 @@
-- 1-2 players - drop-in co-op
+- 1-2 players - drop-in co-op or versus
 - stick fight style fighting game
 	- fighting games can be hard due to assets
 - not top down
