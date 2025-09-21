@@ -1,11 +1,12 @@
+### knowns
 - 1-2 players - drop-in co-op or versus
 - stick fight style fighting game
 	- fighting games can be hard due to assets
 - not top down
 
-- legally distinct gathering place platformer
+### legally distinct gathering place platformer
 	- different courses
-- 169 ⭐
+### 169 ⭐
 	- random on ramp, avoid traffic and exit on an off ramp
 	- your ghost gets added on completion
 	- "insurance claim filed"
@@ -25,9 +26,9 @@
 		- mario kart star
 	- high beams vaporize ghosts
 
-- motherlode legally distinct "golden driller"
+### motherlode legally distinct "golden driller"
 
-- physics based 2p platformer
+### physics based 2p platformer
 	- climbing physics game with gravity
 	- button to gravitate towards other player
 	- puzzles based on getting into certain areas/timing
